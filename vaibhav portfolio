@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Vaibhav Saxena</h1>
+    <img src="vaibhav.jpg.jpg" alt="Vaibhav Saxena Photo" width="200">
+    <h2>BTech(CSE)</h2>
+    <h3>3rd Year Student</h3>
+
+    <hr>
+    <h2>About Me</h2>
+    <p>
+        I have experience in coding with Java and Python, along with various professional certifications that have strengthened my technical and analytical skills. I have also worked on project management, which improved my planning, coordination, and problem-solving abilities. These experiences help me adapt quickly, work efficiently in teams, and deliver results effectively.
+
+    </p>
+
+    <hr>
+    <h2>Education</h2>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Degree</th>
+            <th>College</th>
+            <th>Year</th>
+            <th>CGPA</th>
+        </tr>
+        <tr>
+            <td>B.Tech (CSE)</td>
+            <td>Galgotias University</td>
+            <td>2023 - 2027</td>
+            <td>7.35</td>
+        </tr>
+    </table>
+
+    <hr>
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>Java Programming,Python,C++</li>
+        <li>Data Structures & Algorithms</li>
+        <li>Web Technologies : HTML , CSS , JavaScript</li>
+        <li>Tools and Frameworks</li>
+    </ul>
+
+    <hr>
+    <h2>Projects</h2>
+
+    <h3>1. Food Delivery App   | Python</h3>
+
+    <h3>2. Student GradeBook | JSP,Servlet,HTML,CSS ,Javascript ,MySQL (for database)</h3>
+
+    <h3>3. Portfolio Website</h3>
+    <p>Built a simple personal portfolio website using HTML.</p>
+
+    <hr>
+    <h2>Achievements</h2>
+    <ul>
+        <li>Python Certification from GUVI 	</li>
+        <li>Java Programming Certification from GUVI</li>
+        <li>Project Management & Partnership Certification from Havoc Events</li>
+    </ul>
+
+    <hr>
+
+    <h2>Contact Information</h2>
+    <p>Email: vaibhavsaxena5819@gmail.com</p>
+    <p>Phone: +91-8791181323</p>
+    <p>LinkedIn: www.linkedin.com/in/vaibhav-saxena-377131274   </p>
+    <p>GitHub: https://github.com/vaibhav1525</p>
+
+    <hr>
+
+</body>
+</html>
